@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Metadata -->
+  <title>Sathiya R | UI/UX Designer, Web Developer &amp; AWS Cloud &amp; DevOps Portfolio</title>
+  <meta name="description"
+    content="Official portfolio of Sathiya R — MCA Student, Aspiring UI/UX Designer, Web Developer, and AWS Cloud &amp; DevOps Learner." />
+  <meta name="keywords"
+    content="Sathiya R, UI/UX Designer, Web Developer, AWS Cloud &amp; DevOps, MCA Portfolio, Figma, Flask, MySQL" />
+  <meta name="author" content="Sathiya R" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Sathiya R | UI/UX Designer, Web Developer &amp; AWS Cloud &amp; DevOps" />
+  <meta property="og:description"
+    content="Explore the projects, UI/UX designs, technical skills, education, and certifications of Sathiya R." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%237c3aed'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070b19'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='url(%23g)' font-family='Poppins,sans-serif' font-weight='700' font-size='28'%3ESR%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="bg-orb bg-orb--purple"></span>
+    <span class="bg-orb bg-orb--navy"></span>
+    <span class="bg-orb bg-orb--cyan"></span>
+  </div>
+
+  <!-- ========================
+       STICKY NAVIGATION BAR
+  ========================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Sathiya R Home">
+        <span class="logo-dot" aria-hidden="true"></span>
+        SATHIYA <span>R.</span>
+      </a>
+
+      <nav class="navbar__menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="navbar__links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark or light theme"
+          title="Toggle Dark / Light Mode">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="navbar__toggle" id="nav-toggle" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         HERO SECTION
+    ========================= -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Sathiya R</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            MCA Student | UI/UX Designer | Web Development & Designing | AWS &amp; Cloud Learner
+          </p>
+
+          <p class="hero__description">
+            I'm a passionate MCA fresher interested in UI/UX design, Web Development &amp; Designing,
+            and AWS Cloud &amp; DevOps. I enjoy creating user-friendly interfaces and developing
+            creative digital solutions.
+          </p>
+
+          <div class="hero__actions">
+            <a href="assets/resume/Sathiya_R_Resume.pdf" download="Sathiya_R_Resume.pdf" class="btn btn--primary">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+            <a href="#projects" class="btn btn--secondary">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              <span>View My Projects</span>
+            </a>
+          </div>
+
+          <div class="hero__socials" aria-label="Social Links">
+            <a href="https://linkedin.com/in/sathiya-rathinavadivel" target="_blank" rel="noopener noreferrer"
+              class="social-pill" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Sathiya200434" target="_blank" rel="noopener noreferrer" class="social-pill"
+              aria-label="GitHub Profile">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Sathyadharshini2819@gmail.com" target="_blank"
+              rel="noopener noreferrer" class="social-pill" aria-label="Send Email via Gmail to Sathiya R"
+              title="Compose email in Gmail">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile-stage" id="hero-profile-stage">
+            <div class="profile-orbit" aria-hidden="true">
+              <span class="orbit-particle orbit-particle--one"></span>
+              <span class="orbit-particle orbit-particle--two"></span>
+              <span class="orbit-particle orbit-particle--three"></span>
+            </div>
+
+            <div class="profile-frame glass-card" id="hero-profile-frame">
+              <div class="profile-frame__ring" aria-hidden="true"></div>
+              <div class="profile-frame__spinner" aria-hidden="true"></div>
+
+              <div class="profile-frame__media">
+                <img src="assets/images/profile.jpg"
+                  alt="Portrait of Sathiya R, UI/UX Designer, Web Developer, and AWS Cloud &amp; DevOps Learner"
+                  class="profile-frame__img" id="hero-profile-img" width="380" height="380" loading="eager" />
+                <span class="profile-frame__shine" aria-hidden="true"></span>
+              </div>
+
+              <!-- Optional quick photo preview picker for the user -->
+              <label for="photo-upload-input" class="photo-change-btn" title="Preview your own home page photo">
+                <i class="fa-solid fa-camera" aria-hidden="true"></i>
+                <span>Change Photo</span>
+              </label>
+              <input type="file" id="photo-upload-input" accept="image/*" hidden
+                aria-label="Upload custom home page photo" />
+
+              <!-- Floating role tags -->
+              <div class="floating-chip floating-chip--top glass-card" aria-hidden="true">
+                <i class="fa-brands fa-figma"></i>
+                <span>UI/UX Design</span>
+              </div>
+              <div class="floating-chip floating-chip--bottom glass-card" aria-hidden="true">
+                <i class="fa-solid fa-code"></i>
+                <span>Web Development &amp; Designing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         ABOUT ME SECTION
+    ========================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about__grid">
+          <article class="glass-card about__bio reveal">
+            <div class="about__bio-icon" aria-hidden="true">
+              <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+            <h3>Get to Know Me</h3>
+            <p>
+              Motivated and enthusiastic MCA fresher with knowledge of Python,
+              Web Development, UI/UX Design, HTML, CSS, and JavaScript. Skilled in designing
+              user-friendly interfaces and developing web applications. A quick learner with
+              good problem-solving, creativity, and communication skills, seeking an entry-level
+              opportunity to apply technical knowledge, enhance skills, and grow professionally in the IT industry.
+            </p>
+            <div class="about__resume-bar">
+              <a href="assets/resume/Sathiya_R_Resume.pdf" target="_blank" rel="noopener noreferrer" class="text-link">
+                <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+                <span>Preview Resume (PDF)</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <div class="about__facts reveal">
+            <div class="glass-card fact-card">
+              <div class="fact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="fact-card__label">Location</span>
+                <p class="fact-card__value">Cuddalore, Tamil Nadu, India</p>
+              </div>
+            </div>
+
+            <div class="glass-card fact-card">
+              <div class="fact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <span class="fact-card__label">Current Program</span>
+                <p class="fact-card__value">MCA (2025 – 2027), Pondicherry University</p>
+              </div>
+            </div>
+
+            <div class="glass-card fact-card">
+              <div class="fact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-briefcase"></i>
+              </div>
+              <div>
+                <span class="fact-card__label">Internship Focus</span>
+                <p class="fact-card__value">UI/UX Design @ SCODE Software Solutions</p>
+              </div>
+            </div>
+
+            <div class="glass-card fact-card">
+              <div class="fact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-language"></i>
+              </div>
+              <div>
+                <span class="fact-card__label">Languages Known</span>
+                <p class="fact-card__value">Tamil, English</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         TECHNICAL SKILLS SECTION
+    ========================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Competencies</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Tools, technologies, and design methodologies I work with across UI/UX and web development.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- UI/UX Design -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <h3>UI/UX Design</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-figma" aria-hidden="true"></i> Figma</li>
+              <li class="skill-tag"><i class="fa-solid fa-vector-square" aria-hidden="true"></i> Adobe XD</li>
+              <li class="skill-tag"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Wireframing</li>
+              <li class="skill-tag"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Prototyping</li>
+              <li class="skill-tag"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> UI/UX Design
+                Principles</li>
+            </ul>
+          </article>
+
+          <!-- Design Tools -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <h3>Design Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Adobe Photoshop
+              </li>
+              <li class="skill-tag"><i class="fa-solid fa-bezier-curve" aria-hidden="true"></i> Adobe Illustrator</li>
+              <li class="skill-tag"><i class="fa-solid fa-shapes" aria-hidden="true"></i> Canva</li>
+              <li class="skill-tag"><i class="fa-solid fa-object-group" aria-hidden="true"></i> Balsamiq Wireframes</li>
+            </ul>
+          </article>
+
+          <!-- Web Development -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</li>
+              <li class="skill-tag"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</li>
+              <li class="skill-tag"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</li>
+              <li class="skill-tag"><i class="fa-solid fa-flask" aria-hidden="true"></i> Flask</li>
+            </ul>
+          </article>
+
+          <!-- Programming & Database -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <h3>Programming &amp; Database</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</li>
+              <li class="skill-tag"><i class="fa-solid fa-table" aria-hidden="true"></i> MySQL</li>
+            </ul>
+          </article>
+
+          <!-- Other Tools -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-toolbox"></i>
+              </div>
+              <h3>Other Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-solid fa-file-word" aria-hidden="true"></i> MS Word</li>
+              <li class="skill-tag"><i class="fa-solid fa-file-excel" aria-hidden="true"></i> MS Excel</li>
+              <li class="skill-tag"><i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i> PowerPoint</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         EDUCATION SECTION
+    ========================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="timeline">
+          <!-- MCA -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__period">2025 – 2027</span>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p class="timeline__institution">
+                Rajiv Gandhi College of Engineering and Technology, Puducherry
+              </p>
+              <p class="timeline__meta">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                Pondicherry University
+              </p>
+            </div>
+          </article>
+
+          <!-- BCA -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__period">2022 – 2025</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline__institution">
+                St. Joseph College of Arts &amp; Science, Cuddalore
+              </p>
+              <p class="timeline__meta">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                Annamalai University
+              </p>
+            </div>
+          </article>
+
+          <!-- HSC -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__period">2021 – 2022</span>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline__institution">
+                St. Joseph's Higher Secondary School, Cuddalore
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         INTERNSHIP EXPERIENCE
+    ========================= -->
+    <section class="internship section" id="internship">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Industry Exposure</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="internship__stack">
+          <article class="glass-card internship__card reveal">
+            <div class="internship__header">
+              <div class="internship__title-group">
+                <div class="internship__icon" aria-hidden="true">
+                  <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <div>
+                  <h3>Web Development &amp; Designing Intern</h3>
+                  <p class="internship__company">Oasis Infobyte (OIBSIP)</p>
+                </div>
+              </div>
+              <span class="internship__date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                1-Month Internship &bull; Present (NOV-DEC 2026)
+              </span>
+            </div>
+
+            <ul class="internship__list">
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Hands-on experience in HTML5, CSS3, and responsive web design.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Working on practical web development tasks and projects.</span>
+              </li>
+            </ul>
+
+            <div class="internship__tools">
+              <span class="tech-chip">HTML5</span>
+              <span class="tech-chip">CSS3</span>
+              <span class="tech-chip">Responsive Web Design</span>
+              <span class="tech-chip">Web Projects</span>
+            </div>
+          </article>
+
+          <article class="glass-card internship__card reveal">
+            <div class="internship__header">
+              <div class="internship__title-group">
+                <div class="internship__icon" aria-hidden="true">
+                  <i class="fa-solid fa-bezier-curve"></i>
+                </div>
+                <div>
+                  <h3>UI/UX Design Intern</h3>
+                  <p class="internship__company">SCODE Software Solutions</p>
+                </div>
+              </div>
+              <span class="internship__date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                June 2024
+              </span>
+            </div>
+
+            <ul class="internship__list">
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Completed an intensive 5-day internship focused on practical interface design.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Applied UI/UX design principles using Figma and Adobe Photoshop.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Collaborated with design and development teams to improve user experience.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Created user-friendly interface designs and recognized for contribution to team projects.</span>
+              </li>
+            </ul>
+
+            <div class="internship__tools">
+              <span class="tech-chip">Figma</span>
+              <span class="tech-chip">Adobe Photoshop</span>
+              <span class="tech-chip">UI/UX Principles</span>
+              <span class="tech-chip">Team Collaboration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PROJECTS SECTION
+    ========================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic and design projects showcasing full-stack web fundamentals and user-centered UI/UX design.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal">
+            <div class="project-card__media">
+              <img src="assets/images/project-nursery.jpg"
+                alt="Plant Nursery and Gardening Services E-Commerce Platform web preview" loading="lazy" width="800"
+                height="500" />
+              <span class="project-card__badge">Postgraduate Academic Project</span>
+            </div>
+
+            <div class="project-card__body">
+              <h3>Plant Nursery &amp; Gardening Services E-Commerce Platform</h3>
+              <p class="project-card__desc">
+                Developed a web-based e-commerce platform that allows customers to purchase
+                plants online and book gardening services.
+              </p>
+
+              <div class="project-card__features">
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Customer, Seller and Admin modules</li>
+                  <li>Plant product management</li>
+                  <li>Online order management</li>
+                  <li>Inventory management</li>
+                  <li>Gardening service booking</li>
+                </ul>
+              </div>
+
+              <div class="project-card__tech">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Flask</span>
+                <span class="tech-chip">MySQL</span>
+                <span class="tech-chip">HTML</span>
+                <span class="tech-chip">CSS</span>
+                <span class="tech-chip">JavaScript</span>
+              </div>
+
+              <div class="project-card__footer">
+                <a href="https://github.com/Sathiya200434/MCA--MINI-PROJECT-" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal">
+            <div class="project-card__media">
+              <img src="assets/images/project-rental.jpg" alt="Rental Application UI/UX Design mockup in Figma"
+                loading="lazy" width="800" height="500" />
+              <span class="project-card__badge">UI/UX Case Study</span>
+            </div>
+
+            <div class="project-card__body">
+              <h3>Rental Application – UI/UX Design</h3>
+              <p class="project-card__desc">
+                Designed a user-friendly rental application in Figma for individuals
+                searching for rental properties.
+              </p>
+
+              <div class="project-card__features">
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Property search interface</li>
+                  <li>User-friendly navigation</li>
+                  <li>Wireframes and prototypes</li>
+                  <li>Creative visual assets</li>
+                </ul>
+              </div>
+
+              <div class="project-card__tech">
+                <span class="tech-chip">Figma</span>
+                <span class="tech-chip">Balsamiq Wireframes</span>
+                <span class="tech-chip">Adobe Photoshop</span>
+              </div>
+
+              <div class="project-card__footer">
+                <a href="https://www.figma.com/design/CtT6xecwQuCFUPcBlQhDLX/rental-app-project?node-id=0-1&t=iTUWNXEICNVqqx8t-1"
+                  target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                  <i class="fa-brands fa-figma" aria-hidden="true"></i>
+                  <span>Design Link</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal">
+            <div class="project-card__media">
+              <img src="assets/images/project-portfolio.jpg"
+                alt="Personal Portfolio Website responsive UI preview" loading="lazy" width="800" height="500" />
+              <span class="project-card__badge">Web Design &amp; Frontend</span>
+            </div>
+
+            <div class="project-card__body">
+              <h3>Personal Portfolio Website</h3>
+              <p class="project-card__desc">
+                Designed and developed a responsive personal portfolio website to showcase my profile,
+                technical skills, projects, resume, and contact information. The website features a modern
+                user interface, attractive design, smooth animations, and responsive layouts for different
+                screen sizes.
+              </p>
+
+              <div class="project-card__features">
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Responsive website design</li>
+                  <li>Modern and attractive UI</li>
+                  <li>About Me &amp; Skills showcase</li>
+                  <li>Projects showcase &amp; Resume download</li>
+                  <li>Contact section, smooth scrolling &amp; animations</li>
+                </ul>
+              </div>
+
+              <div class="project-card__tech">
+                <span class="tech-chip">HTML5</span>
+                <span class="tech-chip">CSS3</span>
+                <span class="tech-chip">JavaScript</span>
+              </div>
+
+              <div class="project-card__footer">
+                <a href="#home" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+                <a href="https://github.com/Sathiya200434/Personal-Portfolio-Website" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--secondary btn--sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         CERTIFICATIONS SECTION
+    ========================= -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Continuous Learning</span>
+          <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+        </div>
+
+        <div class="certs__grid">
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>The Joy of Computing Using Python</h3>
+              <p>NPTEL Online Certification</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-pen-ruler"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>UI/UX Design</h3>
+              <p>LOGIN 360, Velachery, Chennai</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-image"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>Adobe Photoshop & Canvas</h3>
+              <p>Next Gen Solutions, Cuddalore</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-file-lines"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>MS Office (Word, Excel, PowerPoint)</h3>
+              <p>CSC Computer Education in Manjakuppam, Cuddalore </p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-terminal"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>Python 3.4.3 Training</h3>
+              <p>Spoken Tutorial, IIT Bombay</p>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <i class="fa-brands fa-android"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3>Android App using Kotlin</h3>
+              <p>Spoken Tutorial, IIT Bombay</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         CONTACT SECTION
+    ========================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Looking for an entry-level UI/UX Designer, Web Developer, or AWS Cloud &amp; DevOps role? Feel free to reach
+            out!
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact Information -->
+          <div class="contact__info reveal">
+            <div class="glass-card contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-card__details">
+                <span class="contact-card__label">Email</span>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Sathyadharshini2819@gmail.com" target="_blank"
+                  rel="noopener noreferrer" class="contact-card__link" title="Compose email in Gmail">
+                  Sathyadharshini2819@gmail.com
+                </a>
+                <button type="button" class="copy-btn" id="copy-email-btn" data-email="Sathyadharshini2819@gmail.com">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  <span>Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-card__details">
+                <span class="contact-card__label">Phone</span>
+                <a href="tel:+916369989478" class="contact-card__link">+91 6369989478</a>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-card__details">
+                <span class="contact-card__label">Location</span>
+                <p class="contact-card__value">Cuddalore, Tamil Nadu, India</p>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card contact-card--socials">
+              <span class="contact-card__label">Profiles</span>
+              <div class="contact-socials">
+                <a href="https://linkedin.com/in/sathiya-rathinavadivel" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--secondary btn--sm">
+                  <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIN</span>
+                </a>
+                <a href="https://github.com/Sathiya200434" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--secondary btn--sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form -->
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <h3 class="contact-form__title">Send a Message</h3>
+
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your full name" autocomplete="name"
+                required />
+              <span class="form-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="name@example.com" autocomplete="email"
+                required />
+              <span class="form-error" id="error-email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5"
+                placeholder="Write your message, role inquiry, or feedback..." required></textarea>
+              <span class="form-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Send Message</span>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       FOOTER SECTION
+  ========================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo">
+          <span class="logo-dot" aria-hidden="true"></span>
+          SATHIYA <span>R.</span>
+        </a>
+        <p>Designed &amp; Developed by Sathiya R</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer Quick Links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#internship">Internship</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__socials" aria-label="Footer Social Links">
+        <a href="https://linkedin.com/in/sathiya-rathinavadivel" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/Sathiya200434" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Sathyadharshini2819@gmail.com" target="_blank"
+          rel="noopener noreferrer" aria-label="Send Email via Gmail" title="Compose email in Gmail">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="copyright-year">2026</span> Sathiya R. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
